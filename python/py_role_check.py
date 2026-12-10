@@ -20,7 +20,10 @@ def read_env(path):
 CHECKS = [
     ("진짜 표 읽기", "select count(*) from shows", True),
     ("진짜 표에서 지우기", "delete from shows where false", False),
-    ("진짜 표에 넣기", "insert into runs select * from runs where false", False),
+    ("진짜 표에 넣기", "insert into runs select * from runs where false", True),
+    ("스냅샷 표 고치기", "update show_snapshots set src = src where false", True),
+    ("다른 진짜 표 고치기", "update shows set title = title where false", False),
+    ("진짜 표 비우기", "truncate runs", False),
     ("진짜 자리에 표 만들기", "create table public.perm_test (n int)", False),
     ("진짜 표 없애기", "drop table show_snapshots", False),
     ("연습용 자리에 표 만들기", "create table py.perm_test (n int)", True),
