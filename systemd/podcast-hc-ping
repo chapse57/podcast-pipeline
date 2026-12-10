@@ -1,0 +1,21 @@
+#!/bin/sh
+# Healthchecks.io 에 시작/끝 신호를 보낸다. systemd 가 부른다.
+# start: 시작 신호. end: 서비스 결과가 success 면 성공, 아니면 /fail.
+# 신호를 못 보내도 수집을 실패로 만들지 않는다 (항상 종료 0).
+if [ -z "$HC_PING_URL" ]; then
+  echo "hc: HC_PING_URL 없음, 신호 안 보냄"
+  exit 0
+fi
+case "$1" in
+  start) suffix=/start; label=시작 ;;
+  end)
+    if [ "$SERVICE_RESULT" = success ]; then suffix=; label=성공
+    else suffix=/fail; label="실패 $SERVICE_RESULT"; fi ;;
+  *) echo "hc: 사용법 podcast-hc-ping start|end"; exit 0 ;;
+esac
+if curl -fsS -m 10 --retry 3 -o /dev/null "$HC_PING_URL$suffix"; then
+  echo "hc: 신호 보냄 ($label)"
+else
+  echo "hc: 신호 보내기 실패 ($label)"
+fi
+exit 0
