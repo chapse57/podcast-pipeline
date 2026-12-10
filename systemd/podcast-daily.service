@@ -1,0 +1,9 @@
+[Unit]
+Description=Podcast daily: collect, load, check, alert
+Wants=network-online.target
+After=network-online.target docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/podcast-daily

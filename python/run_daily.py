@@ -1,0 +1,133 @@
+"""run_daily.py: podcast-daily(bash)의 Python 판. 받기 -> 원본 보관 -> 넣기 -> 검사 -> 문제가 있으면 디스코드 알림.
+
+지금은 연습용 자리(py 스키마)에 넣는다. 진짜 표는 건드리지 않는다. 손으로만 돌린다.
+    사용: ~/podcast/py/venv/bin/python ~/podcast/py/run_daily.py
+          ~/podcast/py/venv/bin/python ~/podcast/py/run_daily.py --test-alert   (알림 길만 시험)
+끝날 때 0 = 합격, 1 = 문제 있음.
+"""
+import json
+import socket
+import sys
+import time
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import psycopg
+
+from check_run import run_checks
+from load_raw import ENV_FILE, SCHEMA, SOURCE, TERMS, connect, load_term, read_env
+
+RAW = Path.home() / "podcast" / "py" / "raw"
+SEARCH_URL = "https://itunes.apple.com/search?"
+RETRIES = 2            # bash 의 curl --retry 2 와 같다: 처음 1번 + 다시 2번
+RETRY_WAIT = 5         # 다시 받기 전에 쉬는 초
+
+
+def fetch(term, out_dir):
+    """검색어 하나를 받아 원본을 저장한다. 실패하면 RETRIES 번까지 다시 받는다."""
+    url = SEARCH_URL + urllib.parse.urlencode({"term": term, "entity": "podcast", "limit": 10})
+    out = out_dir / (term.replace(" ", "-") + ".json")
+    last_error = None
+    for attempt in range(1 + RETRIES):
+        if attempt:
+            time.sleep(RETRY_WAIT)
+        try:
+            with urllib.request.urlopen(url, timeout=30) as response:
+                body = response.read()
+            json.loads(body)["resultCount"]          # JSON 이 맞는지, 채널 수 칸이 있는지
+        except (OSError, ValueError, KeyError) as error:
+            last_error = error
+            continue
+        tmp = out.with_suffix(".tmp")
+        tmp.write_bytes(body)
+        tmp.rename(out)
+        return out, None
+    return None, f"받기 실패: {term} ({last_error}, {1 + RETRIES}번 시도)"
+
+
+def send_alert(webhook, problems):
+    now = datetime.now(ZoneInfo("Asia/Seoul")).strftime("%m-%d %H:%M")
+    lines = [f"[podcast-daily-py] 문제 {len(problems)}건 ({socket.gethostname()}, {now} KST)"]
+    lines += [f"- {p}" for p in problems]
+    message = "\n".join(lines)
+    print(message)
+    if not webhook:
+        print("알림 주소 없음 (~/podcast/py/.env 에 DISCORD_WEBHOOK 가 없다)")
+        return
+    request = urllib.request.Request(
+        webhook,
+        data=json.dumps({"content": message}).encode(),
+        # 디스코드는 파이썬 기본 User-Agent 를 막는다. 이름을 따로 붙인다
+        headers={"Content-Type": "application/json", "User-Agent": "podcast-daily-py/1.0"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=15):
+            pass
+        print("알림 보냄")
+    except OSError as error:
+        print(f"알림 보내기 실패 ({error})")
+
+
+def main():
+    webhook = read_env(ENV_FILE).get("DISCORD_WEBHOOK", "")
+
+    if sys.argv[1:] == ["--test-alert"]:
+        send_alert(webhook, ["알림 시험입니다. 고장 아님"])
+        return 0
+
+    since = datetime.now(timezone.utc).isoformat()
+    run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    out_dir = RAW / run_id
+    out_dir.mkdir(parents=True, exist_ok=True)
+    problems = []
+    print(f"== run_daily 시작 {since} (넣는 곳: {SCHEMA}) ==")
+
+    # 1. 받기: DB 상태와 상관없이 먼저 받아서 원본을 남긴다
+    fetched = []
+    for term in TERMS:
+        path, problem = fetch(term, out_dir)
+        if problem:
+            problems.append(problem)
+        else:
+            fetched.append((term, path))
+
+    try:
+        conn = connect()
+    except psycopg.OperationalError as error:
+        problems.append("DB 접속 실패: " + str(error).strip().splitlines()[0])
+        conn = None
+
+    if conn:
+        with conn:
+            # 2. 넣기 (제약에 걸리면 이 검색어는 통째로 안 들어간다)
+            for term, path in fetched:
+                try:
+                    results = json.loads(path.read_bytes()).get("results") or []
+                    found, inserted, status = load_term(conn, term, results)
+                    print(f"  {term}: found {found} / inserted {inserted} / {status}")
+                except (ValueError, AttributeError, psycopg.Error) as error:
+                    problems.append(f"넣기 실패: {term} ({str(error).strip().splitlines()[0]})")
+
+            # 3. 검사
+            try:
+                problems += run_checks(conn, SCHEMA, SOURCE, since)
+            except psycopg.Error as error:
+                problems.append("검사 자체가 실패: " + str(error).strip().splitlines()[0])
+
+    print(f"  원본 보관: {out_dir} ({len(list(out_dir.glob('*.json')))}개 파일)")
+    if not problems:
+        print("== 합격 ==")
+        return 0
+
+    # 4. 알림
+    print("== 불합격 ==")
+    send_alert(webhook, problems)
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

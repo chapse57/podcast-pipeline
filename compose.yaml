@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:17
+    container_name: podcast-db
+    restart: unless-stopped
+    env_file: .env
+    mem_limit: 256m
+    command: postgres -c shared_buffers=64MB -c max_connections=20
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./import:/import:ro
+volumes:
+  pgdata:

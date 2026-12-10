@@ -1,0 +1,8 @@
+.env
+*.env
+venv/
+raw/
+__pycache__/
+*.dump
+*.csv
+*.bak-*

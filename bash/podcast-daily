@@ -1,0 +1,80 @@
+#!/usr/bin/env bash
+# podcast-daily: 받기 -> 원본 보관 -> 넣기 -> 검사 -> 문제가 있으면 디스코드 알림
+# root 로 돈다 (docker 를 써야 해서). 설치 위치 /usr/local/sbin/podcast-daily, 주인 root.
+#   손으로:   sudo podcast-daily
+#   자동:     podcast-daily.timer (매일 08:30 KST)
+#   기록 보기: journalctl -u podcast-daily
+# 끝날 때 0 = 합격, 1 = 문제 있음.
+set -uo pipefail
+
+DIR=/home/jinnu/podcast
+RAW="$DIR/import/raw"          # 받은 원본을 실행마다 폴더 하나씩 쌓는다. 지우지 않는다
+MAX_NEW_FAILURES=5             # 한 번 실행에 failures 로 이만큼 가면 이상으로 본다 (평소 0~1, RSS 칸을 못 읽으면 약 39)
+TERMS=("running" "politics" "true crime" "startup")
+PSQL=(docker compose -f "$DIR/compose.yaml" exec -T db
+      psql -U podcast -d podcast -X -q -At -v ON_ERROR_STOP=1 -P pager=off)
+
+# 알림 주소는 root 만 읽는 파일에 둔다. 없으면 알림 없이 돈다.
+[[ -r /etc/podcast-daily.env ]] && . /etc/podcast-daily.env
+
+since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+run_id=$(date -u +%Y%m%dT%H%M%SZ)
+problems=()
+mkdir -p "$RAW/$run_id"
+echo "== podcast-daily 시작 $since =="
+
+for term in "${TERMS[@]}"; do
+  slug=${term// /-}
+  out="$RAW/$run_id/$slug.json"
+  # 1. 받기
+  if ! curl -fsS --max-time 30 --retry 2 --get "https://itunes.apple.com/search" \
+        --data-urlencode "term=$term" --data "entity=podcast" --data "limit=10" -o "$out.tmp"; then
+    problems+=("받기 실패: $term")
+    rm -f "$out.tmp"
+    continue
+  fi
+  mv "$out.tmp" "$out"
+  # 2. 넣기 (제약에 걸리면 이 검색어는 통째로 안 들어간다)
+  if ! "${PSQL[@]}" -v term="$term" -v file="/import/raw/$run_id/$slug.json" -f /import/collect.sql; then
+    problems+=("넣기 실패: $term")
+  fi
+done
+
+# 3. 검사 (문제 하나에 한 줄. 빈 출력이면 합격)
+if check=$("${PSQL[@]}" -v since="$since" -v n_terms="${#TERMS[@]}" -v max_new_failures="$MAX_NEW_FAILURES" -f /import/daily-check.sql); then
+  while IFS= read -r line; do [[ -n "$line" ]] && problems+=("$line"); done <<<"$check"
+else
+  problems+=("검사 자체가 실패 (DB 에 못 붙었거나 SQL 오류)")
+fi
+
+# 이번 실행 요약 (기록용)
+"${PSQL[@]}" -v since="$since" <<'SQL' || true
+SELECT '  ' || term || ': found ' || found || ' / inserted ' || inserted || ' / ' || status
+FROM runs WHERE source = 'server' AND ranat >= :'since'::timestamptz ORDER BY ranat;
+SELECT '  shows 전체 ' || count(*) || '행 / failures 전체 ' || (SELECT count(*) FROM failures) || '행' FROM shows;
+SELECT '  스냅샷 이번 실행 ' || count(*) || '행 / 전체 ' || (SELECT count(*) FROM show_snapshots) || '행'
+FROM show_snapshots WHERE fetched_at >= :'since'::timestamptz;
+SQL
+echo "  원본 보관: $RAW/$run_id ($(ls "$RAW/$run_id" 2>/dev/null | wc -l)개 파일)"
+
+if ((${#problems[@]} == 0)); then
+  echo "== 합격 =="
+  exit 0
+fi
+
+# 4. 알림
+msg="[podcast-daily] 문제 ${#problems[@]}건 ($(hostname), $(TZ=Asia/Seoul date '+%m-%d %H:%M') KST)"
+for p in "${problems[@]}"; do msg+=$'\n'"- $p"; done
+echo "== 불합격 =="
+echo "$msg"
+if [[ -n "${DISCORD_WEBHOOK:-}" ]]; then
+  body=$(python3 -c 'import json,sys; print(json.dumps({"content": sys.argv[1]}))' "$msg")
+  if curl -fsS --max-time 15 -H 'Content-Type: application/json' -d "$body" "$DISCORD_WEBHOOK" >/dev/null; then
+    echo "알림 보냄"
+  else
+    echo "알림 보내기 실패"
+  fi
+else
+  echo "알림 주소 없음 (/etc/podcast-daily.env 에 DISCORD_WEBHOOK 가 없다)"
+fi
+exit 1
