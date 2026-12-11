@@ -1,0 +1,9 @@
+[Unit]
+Description=Run podcast-backup daily at 20:45 KST
+
+[Timer]
+OnCalendar=*-*-* 20:45:00 Asia/Seoul
+Persistent=true
+
+[Install]
+WantedBy=timers.target

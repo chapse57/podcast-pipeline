@@ -1,0 +1,31 @@
+#!/bin/sh
+# 하루 한 번: DB 덤프를 뜨고, 덤프와 원본 JSON 을 Google Drive(gdrive:podcast-backup)로 복사한다.
+# root 로 돈다 (docker, /root 의 rclone 설정). Drive 쪽은 copy 라서 아무것도 지우지 않는다.
+# 서버 안의 덤프만 14일이 지나면 지운다.
+set -eu
+umask 077
+export RCLONE_CONFIG="${RCLONE_CONFIG:-/root/.config/rclone/rclone.conf}"
+B="${BACKUP_DIR:-/home/jinnu/podcast/backup}"
+P="${PODCAST_DIR:-/home/jinnu/podcast}"
+DC="docker compose -f $P/compose.yaml exec -T db"
+F="$B/podcast-$(date -u +%Y%m%dT%H%MZ).dump"
+trap 'rm -f "$F.part"' EXIT   # 중간에 실패하면 반쪽 파일을 남기지 않는다
+
+# 1. 덤프: 다 뜨고 검사까지 통과해야 .part 를 떼어 진짜 이름으로 바꾼다
+$DC pg_dump -U podcast -d podcast -Fc > "$F.part"
+$DC pg_restore --list < "$F.part" > /dev/null
+mv "$F.part" "$F"
+echo "덤프 확인: $F ($(stat -c %s "$F") 바이트)"
+
+# 2. Drive 로 복사 (copy: 받는 쪽은 지우지 않음, 같은 파일은 건너뜀)
+rclone copy "$B" gdrive:podcast-backup/db --include 'podcast-*.dump'
+for d in py import; do
+  if [ -d "$P/$d/raw" ]; then
+    rclone copy "$P/$d/raw" "gdrive:podcast-backup/raw/$d"
+  fi
+done
+echo "Drive 복사 끝: $(rclone lsf gdrive:podcast-backup/db | wc -l)개 덤프"
+
+# 3. 서버 안의 오래된 덤프만 정리 (Drive 사본은 그대로)
+find "$B" -maxdepth 1 -name 'podcast-*.dump' -mtime +14 -print -delete
+echo "== 백업 합격 =="

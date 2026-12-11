@@ -1,0 +1,13 @@
+[Unit]
+Description=Podcast backup: DB dump + raw JSON to Google Drive
+Wants=network-online.target
+After=network-online.target docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/podcast-backup-hc.env
+ExecStartPre=/usr/local/sbin/podcast-hc-ping start
+ExecStart=/usr/local/sbin/podcast-backup
+ExecStopPost=/usr/local/sbin/podcast-hc-ping end
+TimeoutStartSec=30min
