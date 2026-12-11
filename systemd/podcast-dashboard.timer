@@ -1,0 +1,10 @@
+[Unit]
+Description=Run podcast-dashboard at 08:35 and 20:35 KST (after collection)
+
+[Timer]
+OnCalendar=*-*-* 08:35:00 Asia/Seoul
+OnCalendar=*-*-* 20:35:00 Asia/Seoul
+Persistent=true
+
+[Install]
+WantedBy=timers.target
