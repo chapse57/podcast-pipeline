@@ -1,6 +1,7 @@
-"""run_daily.py: podcast-daily(bash)의 Python 판. 받기 -> 원본 보관 -> 넣기 -> 검사 -> 문제가 있으면 디스코드 알림.
+"""run_daily.py: 하루 실행. 받기 -> 원본 보관 -> 넣기 -> 검사 -> 문제가 있으면 디스코드 알림.
 
-지금은 연습용 자리(py 스키마)에 넣는다. 진짜 표는 건드리지 않는다. 손으로만 돌린다.
+12/10부터 운영 중이다. systemd 타이머가 08:30·20:30 KST에 jinnu 계정으로 부른다(systemd/python.conf). 그 전에는 bash 판(bash/podcast-daily)이 돌았다.
+넣는 곳은 환경 변수 PODCAST_SCHEMA 로 정한다: 타이머는 public(진짜 표), 손으로 돌리면 기본값 py(연습용 자리).
     사용: ~/podcast/py/venv/bin/python ~/podcast/py/run_daily.py
           ~/podcast/py/venv/bin/python ~/podcast/py/run_daily.py --test-alert   (알림 길만 시험)
 끝날 때 0 = 합격, 1 = 문제 있음.

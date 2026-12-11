@@ -1,6 +1,6 @@
 """load_raw.py: 받아 둔 원본 폴더 하나를 DB 에 넣는다. 규칙은 collect.sql 과 같다.
 
-쓰는 곳은 연습용 자리(py 스키마)뿐이다. 진짜 표는 건드리지 않는다.
+넣는 곳은 환경 변수 PODCAST_SCHEMA 로 정한다: 기본값 py(연습용 자리, 비교 도구가 씀), 운영 타이머는 public(진짜 표). 두 값 말고는 바로 멈춘다.
     사용: ~/podcast/py/venv/bin/python ~/podcast/py/load_raw.py <원본 폴더>
 끝날 때 0 = 전부 들어감, 1 = 문제 있음.
 """
