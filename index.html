@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podcast pipeline 대시보드</title>
+<style>
+  :root { --ink:#1d2430; --sub:#5b6676; --line:#e3e7ee; --bg:#f6f8fb; --ok:#1f8a4c; --bad:#c62f2f; --accent:#2f6fd6; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:24px 24px 8px; max-width:1100px; margin:0 auto; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--sub); font-size:13px; }
+  main { max-width:1100px; margin:0 auto; padding:8px 24px 40px; display:grid; gap:16px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px,1fr)); gap:12px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .kpi .label { color:var(--sub); font-size:12px; }
+  .kpi .value { font-size:24px; font-weight:600; margin-top:4px; }
+  h2 { font-size:16px; margin:0 0 12px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--sub); font-weight:500; }
+  td.num, th.num { text-align:right; }
+  .ok { color:var(--ok); font-weight:600; }
+  .bad { color:var(--bad); font-weight:600; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width: 800px) { .two { grid-template-columns:1fr; } }
+  .growth tr { cursor:pointer; }
+  .growth tr.sel { background:#eef4ff; }
+  .growth td.title { white-space:normal; }
+  .ranks { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:16px; }
+  .ranks > div { min-width:0; }
+  .ranks table { table-layout:fixed; }
+  .ranks td { white-space:normal; overflow-wrap:anywhere; vertical-align:top; }
+  .ranks td:first-child { width:28px; }
+  .ranks td:last-child { width:44px; }
+  .kpi .sub { margin-top:4px; }
+  .up { color:var(--ok); } .down { color:var(--bad); } .new { color:var(--accent); }
+  .scroll { overflow-x:auto; }
+  footer { max-width:1100px; margin:0 auto; padding:0 24px 32px; color:var(--sub); font-size:12px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Podcast pipeline 대시보드</h1>
+  <div class="sub" id="meta">불러오는 중…</div>
+</header>
+<main>
+  <section class="kpis" id="kpis"></section>
+
+  <section class="card">
+    <h2>최근 수집 실행</h2>
+    <div class="scroll"><table id="runs"></table></div>
+  </section>
+
+  <section class="two">
+    <div class="card">
+      <h2>에피소드가 가장 많이 늘어난 채널</h2>
+      <table class="growth" id="growth"></table>
+    </div>
+    <div class="card">
+      <h2 id="chart-title">날짜별 에피소드 수</h2>
+      <canvas id="chart" height="260"></canvas>
+      <div class="sub">선이 이어져도 점이 없는 날은 기록이 없는 날입니다. 11/25~12/07은 Make 시절 처음 저장한 값만 있고, 12/08부터 서버가 매일 기록합니다.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>검색어별 순위 (아이튠즈 검색 결과 상위 10)</h2>
+    <div class="ranks" id="ranks"></div>
+  </section>
+</main>
+<footer>
+  서버(Ubuntu, systemd 타이머)가 수집 뒤 DB에서 숫자를 뽑아 이 페이지의 data.json을 다시 만듭니다. 화면은 그 파일만 읽어서 그립니다.
+  코드: <a href="https://github.com/chapse57/podcast-pipeline">github.com/chapse57/podcast-pipeline</a>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

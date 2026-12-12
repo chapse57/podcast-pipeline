@@ -1,0 +1,2402 @@
+{
+ "generated_at": "2026-12-12 20:35",
+ "summary": {
+  "channels": 49,
+  "snapshot_rows": 249,
+  "first_day": "2026-11-25",
+  "last_day": "2026-12-12",
+  "last_run": "2026-12-12 20:30",
+  "last_run_ok": true,
+  "streak": 9,
+  "timer_runs": 9
+ },
+ "runs": [
+  {
+   "at": "2026-12-12 20:30",
+   "source": "python",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-12 08:30",
+   "source": "python",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-11 20:30",
+   "source": "python",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 1,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-11 08:30",
+   "source": "python",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-10 23:02",
+   "source": "python",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": false
+  },
+  {
+   "at": "2026-12-10 23:01",
+   "source": "python",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": false
+  },
+  {
+   "at": "2026-12-10 20:30",
+   "source": "python",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-10 16:29",
+   "source": "python",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": false
+  },
+  {
+   "at": "2026-12-10 08:30",
+   "source": "server",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-09 20:30",
+   "source": "server",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-09 08:30",
+   "source": "server",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-08 20:30",
+   "source": "server",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-08 17:14",
+   "source": "server",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": false
+  },
+  {
+   "at": "2026-12-08 16:30",
+   "source": "server",
+   "terms": {
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": false
+  }
+ ],
+ "growth": [
+  {
+   "id": "987967575",
+   "title": "20/20",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 580
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 594
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 595
+    }
+   ],
+   "added": 15,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1514567166",
+   "title": "The Women's Running Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 411
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 412
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 414
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 415
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 415
+    }
+   ],
+   "added": 13,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1645614328",
+   "title": "Fast Politics with Molly Jong-Fast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 768
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 776
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 776
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 778
+    }
+   ],
+   "added": 10,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1636889625",
+   "title": "THE RUNNING EFFECT PODCAST",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 801
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 808
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 808
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 809
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 810
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 810
+    }
+   ],
+   "added": 9,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "315114957",
+   "title": "This Week in Startups",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 1507
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 1514
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 1514
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 1514
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 1516
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 1516
+    }
+   ],
+   "added": 9,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1774505095",
+   "title": "Raging Moderates with Scott Galloway and Jessica Tarlov",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 271
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 276
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 277
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 278
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 279
+    }
+   ],
+   "added": 8,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1232009882",
+   "title": "True Crime Obsessed",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 654
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 658
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 659
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 659
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 660
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 660
+    }
+   ],
+   "added": 6,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1464919521",
+   "title": "Dateline NBC",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 938
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 943
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 943
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 943
+    }
+   ],
+   "added": 5,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1192761536",
+   "title": "Pod Save America",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 1570
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 1574
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 1573
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 1573
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 1575
+    }
+   ],
+   "added": 5,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1510240831",
+   "title": "The MeidasTouch Podcast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 2204
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 2208
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 2208
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 2208
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 2209
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 2209
+    }
+   ],
+   "added": 5,
+   "since": "2026-11-25"
+  }
+ ],
+ "series": [
+  {
+   "id": "987967575",
+   "title": "20/20",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 580
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 594
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 595
+    }
+   ],
+   "added": 15,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1204523870",
+   "title": "Ali on the Run Show",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 855
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 857
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 858
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 859
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 859
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 859
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1314170606",
+   "title": "All In with Chris Hayes",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-30",
+     "episodes": 435
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-30"
+  },
+  {
+   "id": "1239473998",
+   "title": "Appalachian Mysteria",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 51
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1794450472",
+   "title": "Bulwark Takes",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 596
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 597
+    }
+   ],
+   "added": 1,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "998568017",
+   "title": "Casefile True Crime",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 484
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 486
+    }
+   ],
+   "added": 2,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1692035962",
+   "title": "Coach Bennett's Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 168
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 171
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 171
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 172
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1322200189",
+   "title": "Crime Junkie",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 537
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 539
+    }
+   ],
+   "added": 2,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1464919521",
+   "title": "Dateline NBC",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 938
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 943
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 943
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 943
+    }
+   ],
+   "added": 5,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1645614328",
+   "title": "Fast Politics with Molly Jong-Fast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 768
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 776
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 776
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 778
+    }
+   ],
+   "added": 10,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1453616436",
+   "title": "For The Long Run: Exploring the Why Behind Running",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-06",
+     "episodes": 460
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-06"
+  },
+  {
+   "id": "396900791",
+   "title": "Founders Talk: Startups, CEOs, Leadership",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 105
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1443178389",
+   "title": "How to Start a Startup",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-12-08",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 44
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-08"
+  },
+  {
+   "id": "1500927263",
+   "title": "I Survived",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 230
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 231
+    }
+   ],
+   "added": 1,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1100818156",
+   "title": "I'll Have Another with Lindsey Hein Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-02",
+     "episodes": 400
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-02"
+  },
+  {
+   "id": "1458889590",
+   "title": "Idea to Startup",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 281
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1529346075",
+   "title": "Impolitic with John Heilemann",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-26",
+     "episodes": 432
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 436
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "1379959217",
+   "title": "Morbid",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-29",
+     "episodes": 925
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 928
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 928
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 928
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 929
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-29"
+  },
+  {
+   "id": "1192761536",
+   "title": "Pod Save America",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 1570
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 1574
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 1573
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 1573
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 1575
+    }
+   ],
+   "added": 5,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1774505095",
+   "title": "Raging Moderates with Scott Galloway and Jessica Tarlov",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 271
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 276
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 277
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 278
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 279
+    }
+   ],
+   "added": 8,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1509826894",
+   "title": "RealClearPolitics Podcast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 600
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1584700689",
+   "title": "Running After Age 40",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 128
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "961516002",
+   "title": "Science of Running",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 239
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1628964677",
+   "title": "Serial Killer: A True Crime Podcast",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 8
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "566985370",
+   "title": "Seth Godin's Startup School",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 15
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1089216339",
+   "title": "Someone Knows Something",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 110
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "348690336",
+   "title": "Startup Stories - Mixergy",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 35
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "366931951",
+   "title": "Startups For the Rest of Us",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 329
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 329
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 329
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1636889625",
+   "title": "THE RUNNING EFFECT PODCAST",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 801
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 808
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 808
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 809
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 810
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 810
+    }
+   ],
+   "added": 9,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1145974783",
+   "title": "TechCrunch Startup News",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-26",
+     "episodes": 2007
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "1755941059",
+   "title": "The Average Runner",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 47
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1709915679",
+   "title": "The Bootstrap - Building Startups from Scratch",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 75
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1447684472",
+   "title": "The Bulwark Daily",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 506
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1548604447",
+   "title": "The Ezra Klein Show",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 550
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 553
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 553
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 554
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 554
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 554
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1766128405",
+   "title": "The Faster Beyond 50 Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-27",
+     "episodes": 74
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 76
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 76
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 76
+    }
+   ],
+   "added": 2,
+   "since": "2026-11-27"
+  },
+  {
+   "id": "1551582052",
+   "title": "The Lincoln Project",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 600
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1510240831",
+   "title": "The MeidasTouch Podcast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 2204
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 2208
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 2208
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 2208
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 2209
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 2209
+    }
+   ],
+   "added": 5,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1057255460",
+   "title": "The NPR Politics Podcast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 2010
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1741984871",
+   "title": "The Runna Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 136
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1554535778",
+   "title": "The Running Explained Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 240
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 242
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 242
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 243
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 243
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 243
+    }
+   ],
+   "added": 3,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1593424985",
+   "title": "The Startup Ideas Podcast",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 399
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 403
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 403
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1170932252",
+   "title": "The Strength Running Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 489
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 489
+    }
+   ],
+   "added": 3,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1766286443",
+   "title": "The Women's Running Lab",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-11",
+     "episodes": 58
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 58
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-11"
+  },
+  {
+   "id": "1514567166",
+   "title": "The Women's Running Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 411
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 412
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 414
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 415
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 415
+    }
+   ],
+   "added": 13,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "315114957",
+   "title": "This Week in Startups",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 1507
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 1514
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 1514
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 1514
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 1516
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 1516
+    }
+   ],
+   "added": 9,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1062418176",
+   "title": "True Crime Garage",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-12-04",
+     "episodes": 1157
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-04"
+  },
+  {
+   "id": "1232009882",
+   "title": "True Crime Obsessed",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 654
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 658
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 659
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 659
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 660
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 660
+    }
+   ],
+   "added": 6,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1618050230",
+   "title": "True Crime with Kendall Rae",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 311
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 313
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 313
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 314
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 314
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 314
+    }
+   ],
+   "added": 3,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1236907421",
+   "title": "Y Combinator Startup Podcast",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 351
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 353
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 354
+    }
+   ],
+   "added": 3,
+   "since": "2026-11-25"
+  }
+ ],
+ "ranks": [
+  {
+   "term": "politics",
+   "date": "2026-12-12",
+   "base": "2026-12-08",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "The Bulwark Daily",
+     "before": 2
+    },
+    {
+     "pos": 2,
+     "title": "Pod Save America",
+     "before": 1
+    },
+    {
+     "pos": 3,
+     "title": "Raging Moderates with Scott Galloway and Jessica Tarlov",
+     "before": 4
+    },
+    {
+     "pos": 4,
+     "title": "Bulwark Takes",
+     "before": 6
+    },
+    {
+     "pos": 5,
+     "title": "The Lincoln Project",
+     "before": 3
+    },
+    {
+     "pos": 6,
+     "title": "The NPR Politics Podcast",
+     "before": 5
+    },
+    {
+     "pos": 7,
+     "title": "Fast Politics with Molly Jong-Fast",
+     "before": 7
+    },
+    {
+     "pos": 8,
+     "title": "The Ezra Klein Show",
+     "before": 9
+    },
+    {
+     "pos": 9,
+     "title": "The MeidasTouch Podcast",
+     "before": 8
+    },
+    {
+     "pos": 10,
+     "title": "Impolitic with John Heilemann",
+     "before": 10
+    }
+   ]
+  },
+  {
+   "term": "running",
+   "date": "2026-12-12",
+   "base": "2026-12-08",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "The Runna Podcast",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "The Running Explained Podcast",
+     "before": 3
+    },
+    {
+     "pos": 3,
+     "title": "The Average Runner",
+     "before": 4
+    },
+    {
+     "pos": 4,
+     "title": "Coach Bennett's Podcast",
+     "before": 2
+    },
+    {
+     "pos": 5,
+     "title": "Running After Age 40",
+     "before": 5
+    },
+    {
+     "pos": 6,
+     "title": "Ali on the Run Show",
+     "before": 8
+    },
+    {
+     "pos": 7,
+     "title": "The Strength Running Podcast",
+     "before": 6
+    },
+    {
+     "pos": 8,
+     "title": "The Women's Running Podcast",
+     "before": 7
+    },
+    {
+     "pos": 9,
+     "title": "The Women's Running Lab",
+     "before": null
+    },
+    {
+     "pos": 10,
+     "title": "THE RUNNING EFFECT PODCAST",
+     "before": 9
+    }
+   ]
+  },
+  {
+   "term": "startup",
+   "date": "2026-12-12",
+   "base": "2026-12-08",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "Y Combinator Startup Podcast",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "The Bootstrap - Building Startups from Scratch",
+     "before": 3
+    },
+    {
+     "pos": 3,
+     "title": "Idea to Startup",
+     "before": 7
+    },
+    {
+     "pos": 4,
+     "title": "StartUp Podcast",
+     "before": 5
+    },
+    {
+     "pos": 5,
+     "title": "Founders Talk: Startups, CEOs, Leadership",
+     "before": 4
+    },
+    {
+     "pos": 6,
+     "title": "Seth Godin's Startup School",
+     "before": 2
+    },
+    {
+     "pos": 7,
+     "title": "Startup Stories - Mixergy",
+     "before": 6
+    },
+    {
+     "pos": 8,
+     "title": "The Startup Ideas Podcast",
+     "before": 9
+    },
+    {
+     "pos": 9,
+     "title": "This Week in Startups",
+     "before": 8
+    },
+    {
+     "pos": 10,
+     "title": "Startups For the Rest of Us",
+     "before": null
+    }
+   ]
+  },
+  {
+   "term": "true crime",
+   "date": "2026-12-12",
+   "base": "2026-12-08",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "Crime Junkie",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "True Crime with Kendall Rae",
+     "before": 2
+    },
+    {
+     "pos": 3,
+     "title": "Dateline NBC",
+     "before": 4
+    },
+    {
+     "pos": 4,
+     "title": "Serial Killer: A True Crime Podcast",
+     "before": 3
+    },
+    {
+     "pos": 5,
+     "title": "Someone Knows Something",
+     "before": 5
+    },
+    {
+     "pos": 6,
+     "title": "20/20",
+     "before": 6
+    },
+    {
+     "pos": 7,
+     "title": "True Crime Obsessed",
+     "before": 7
+    },
+    {
+     "pos": 8,
+     "title": "I Survived",
+     "before": 8
+    },
+    {
+     "pos": 9,
+     "title": "Morbid",
+     "before": 9
+    },
+    {
+     "pos": 10,
+     "title": "Casefile True Crime",
+     "before": 10
+    }
+   ]
+  }
+ ]
+}
