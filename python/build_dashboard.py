@@ -19,7 +19,8 @@ TOP_GROWTH = 10      # 에피소드가 가장 많이 늘어난 채널 몇 개를
 RECENT_RUNS = 14     # 최근 실행 몇 번을 보여 줄지 (하루 2번 x 7일)
 RANK_DAYS = 7        # 순위 변화를 며칠 전과 비교할지
 TIMER_TIMES = ("08:30", "20:30")  # systemd 타이머가 도는 시각 (KST)
-TERMS = {"running", "politics", "true crime", "startup"}  # 한 번 실행에 받아야 하는 검색어
+from load_raw import TERMS as NOW_TERMS
+TERM_SETS = ({"running", "politics", "true crime", "startup"}, set(NOW_TERMS))  # 12/13 전 실행은 4개, 그 뒤는 load_raw.py 목록
 
 
 def read_env(path):
@@ -65,7 +66,7 @@ def build(cur):
         b["terms"][term] = {"found": found, "inserted": inserted, "status": status}
     ordered = sorted(batches.values(), key=lambda b: b["at"], reverse=True)
     for b in ordered:
-        b["complete"] = set(b["terms"]) == TERMS  # 손으로 검색어 일부만 돌린 시험은 False
+        b["complete"] = set(b["terms"]) in TERM_SETS  # 손으로 검색어 일부만 돌린 시험은 False
         b["ok"] = b["complete"] and all(t["status"] == "ok" for t in b["terms"].values())
         b["timer"] = b["at"][-5:] in TIMER_TIMES  # 08:30·20:30 이 아니면 사람이 손으로 돌린 실행
     # 연속 합격은 타이머가 혼자 돈 실행만 센다. 손으로 돌린 실행까지 세면 숫자가 부풀려진다

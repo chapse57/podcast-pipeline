@@ -120,8 +120,13 @@ def main():
                 problems.append("검사 자체가 실패: " + str(error).strip().splitlines()[0])
 
     print(f"  원본 보관: {out_dir} ({len(list(out_dir.glob('*.json')))}개 파일)")
+    # "참고:" 줄은 실패로 보지 않는다. 저널에만 남기고 알림은 보내지 않는다 (2026-12-14)
+    notes = [p for p in problems if p.startswith("참고: ")]
+    problems = [p for p in problems if not p.startswith("참고: ")]
+    for note in notes:
+        print(f"  {note}")
     if not problems:
-        print("== 합격 ==")
+        print("== 합격 ==" if not notes else f"== 합격 (참고 {len(notes)}건) ==")
         return 0
 
     # 4. 알림

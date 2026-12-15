@@ -16,7 +16,7 @@ SCHEMA = os.environ.get("PODCAST_SCHEMA", "py")  # 기본은 연습 자리(py). 
 if SCHEMA not in ("py", "public"):
     raise SystemExit(f"PODCAST_SCHEMA는 py 또는 public만 됩니다: {SCHEMA}")
 SOURCE = "python"
-TERMS = ["running", "politics", "true crime", "startup"]
+TERMS = ["running", "politics", "true crime", "startup", "relationship advice", "self improvement", "productivity", "comedy"]  # 12/13 4개 -> 8개. 검색어는 여기서만 정한다
 
 
 def read_env(path):
