@@ -1,4 +1,5 @@
 """load_raw.py: 받아 둔 원본 폴더 하나를 DB 에 넣는다. 규칙은 collect.sql 과 같다.
+다른 점 하나(12/16): 한 응답에 같은 채널이 두 번 오면 순위가 앞선 것만 쓰고 한 번만 센다.
 
 넣는 곳은 환경 변수 PODCAST_SCHEMA 로 정한다: 기본값 py(연습용 자리, 비교 도구가 씀), 운영 타이머는 public(진짜 표). 두 값 말고는 바로 멈춘다.
     사용: ~/podcast/py/venv/bin/python ~/podcast/py/load_raw.py <원본 폴더>
@@ -73,6 +74,11 @@ def load_term(conn, term, results):
             feed = (as_text(show.get("feedUrl")) or "").strip(" ")
             key = int(trackid) if trackid is not None else None
 
+            # 같은 채널이 두 번 오면 순위가 앞선 것만 쓴다. 두 번 세면 "스냅샷 누락"이 잘못 울린다
+            if key in snapshots:
+                continue
+            snapshots[key] = (term, trackid, pos, episodes, as_text(show.get("releaseDate")), title)
+
             if feed:
                 # 이미 있는 채널은 건너뛴다 (trackid 고유 키)
                 cur.execute(
@@ -101,16 +107,12 @@ def load_term(conn, term, results):
                     (term, "feedUrl empty: " + (title or "?"), trackid),
                 )
 
-            # 스냅샷은 채널마다 한 행. 같은 채널이 두 번 오면 순위가 앞선 것만 남긴다
-            snapshots.setdefault(
-                key, (term, trackid, pos, episodes, as_text(show.get("releaseDate")), title)
-            )
-
+        found = len(snapshots)
         status = "ok" if results else "no_results"
         cur.execute(
             f"insert into {SCHEMA}.runs (ranat, term, found, inserted, status, source)"
             " values (now(), %s, %s, %s, %s, %s)",
-            (term, len(results), inserted, status, SOURCE),
+            (term, found, inserted, status, SOURCE),
         )
 
         for row in snapshots.values():
@@ -127,7 +129,7 @@ def load_term(conn, term, results):
                 (*row, SOURCE),
             )
 
-    return len(results), inserted, status
+    return found, inserted, status
 
 
 def main():
