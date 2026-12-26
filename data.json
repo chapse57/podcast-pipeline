@@ -1,0 +1,8378 @@
+{
+ "generated_at": "2026-12-26 20:35",
+ "summary": {
+  "channels": 105,
+  "snapshot_rows": 1389,
+  "first_day": "2026-11-25",
+  "last_day": "2026-12-26",
+  "last_run": "2026-12-26 20:30",
+  "last_run_ok": true,
+  "streak": 37,
+  "timer_runs": 37
+ },
+ "runs": [
+  {
+   "at": "2026-12-26 20:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 1,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-26 08:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-25 20:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-25 08:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 1,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-24 20:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-24 08:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-23 20:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 1,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-23 08:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-22 20:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-22 08:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-21 20:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-21 08:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-20 20:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 1,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  },
+  {
+   "at": "2026-12-20 08:30",
+   "source": "python",
+   "terms": {
+    "comedy": {
+     "found": 10,
+     "inserted": 1,
+     "status": "ok"
+    },
+    "politics": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "productivity": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "relationship advice": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "running": {
+     "found": 10,
+     "inserted": 1,
+     "status": "ok"
+    },
+    "self improvement": {
+     "found": 9,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "startup": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    },
+    "true crime": {
+     "found": 10,
+     "inserted": 0,
+     "status": "ok"
+    }
+   },
+   "complete": true,
+   "ok": true,
+   "timer": true
+  }
+ ],
+ "growth": [
+  {
+   "id": "1514567166",
+   "title": "The Women's Running Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 411
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 412
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 414
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 415
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 415
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 417
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 419
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 420
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 420
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 422
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 424
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 424
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 426
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 426
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 427
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 429
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 429
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 430
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 432
+    }
+   ],
+   "added": 30,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "987967575",
+   "title": "20/20",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 580
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 594
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 598
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 598
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 598
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 599
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 599
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 607
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 607
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 606
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 608
+    }
+   ],
+   "added": 28,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1645614328",
+   "title": "Fast Politics with Molly Jong-Fast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 768
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 776
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 776
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 779
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 780
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 780
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 780
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 782
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 782
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 782
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 783
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 783
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 784
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 785
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 785
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 785
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 787
+    }
+   ],
+   "added": 19,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1774505095",
+   "title": "Raging Moderates with Scott Galloway and Jessica Tarlov",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 271
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 276
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 277
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 278
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 280
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 280
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 283
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 283
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 283
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 285
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 285
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 285
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 287
+    }
+   ],
+   "added": 16,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1314170606",
+   "title": "All In with Chris Hayes",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-30",
+     "episodes": 435
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 449
+    }
+   ],
+   "added": 14,
+   "since": "2026-11-30"
+  },
+  {
+   "id": "1636889625",
+   "title": "THE RUNNING EFFECT PODCAST",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 801
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 808
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 808
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 809
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 810
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 810
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 810
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 813
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 812
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 812
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 814
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 814
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 814
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 815
+    }
+   ],
+   "added": 14,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1192761536",
+   "title": "Pod Save America",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 1570
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 1574
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 1573
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 1573
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 1577
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 1577
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 1577
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 1581
+    }
+   ],
+   "added": 11,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1593424985",
+   "title": "The Startup Ideas Podcast",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 399
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 403
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 403
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 404
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 404
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 404
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 405
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 407
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 407
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 407
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 408
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 408
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 408
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 409
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 409
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 410
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 410
+    }
+   ],
+   "added": 11,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1529346075",
+   "title": "Impolitic with John Heilemann",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-26",
+     "episodes": 432
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 437
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 437
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 439
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 439
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 439
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 440
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 440
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 440
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 441
+    }
+   ],
+   "added": 9,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "1379959217",
+   "title": "Morbid",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-29",
+     "episodes": 925
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 928
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 928
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 928
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 930
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 931
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 931
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 932
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 932
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 932
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 933
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 933
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 933
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 934
+    }
+   ],
+   "added": 9,
+   "since": "2026-11-29"
+  }
+ ],
+ "series": [
+  {
+   "id": "987967575",
+   "title": "20/20",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 580
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 594
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 598
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 598
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 598
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 599
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 599
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 607
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 607
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 606
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 608
+    }
+   ],
+   "added": 28,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1204523870",
+   "title": "Ali on the Run Show",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 855
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 857
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 858
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 859
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 859
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 859
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 859
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 859
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 860
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 860
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 861
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 861
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 861
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 861
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 861
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 861
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 862
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 862
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 862
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 862
+    }
+   ],
+   "added": 7,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1314170606",
+   "title": "All In with Chris Hayes",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-30",
+     "episodes": 435
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 449
+    }
+   ],
+   "added": 14,
+   "since": "2026-11-30"
+  },
+  {
+   "id": "1239473998",
+   "title": "Appalachian Mysteria",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 51
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1811041945",
+   "title": "Ask Angela: Relationship Advice for Love After Trauma",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 36
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1784567047",
+   "title": "Ask Dr. Jodi - Mental Health & Relationship Advice",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 37
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 37
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "554734474",
+   "title": "Beyond the To-Do List - Productivity for Work and Life",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 616
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 616
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 616
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 617
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 617
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 617
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 618
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 618
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 618
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 618
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 618
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 618
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 618
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 618
+    }
+   ],
+   "added": 2,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1794450472",
+   "title": "Bulwark Takes",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 596
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 595
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 597
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 597
+    }
+   ],
+   "added": 1,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "998568017",
+   "title": "Casefile True Crime",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 484
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 489
+    }
+   ],
+   "added": 5,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1507433269",
+   "title": "Clean Comedy Time",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 55
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 55
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1692035962",
+   "title": "Coach Bennett's Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 168
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 171
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 171
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 172
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 172
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1574510281",
+   "title": "Comedy Central Stand-Up",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 381
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 381
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 381
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 382
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 383
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 383
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 383
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 383
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 383
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 383
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 384
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 384
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 385
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 385
+    }
+   ],
+   "added": 4,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1438054347",
+   "title": "Conan O’Brien Needs A Friend",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 762
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 763
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 763
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 763
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 764
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 764
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 764
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 764
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 764
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 765
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 765
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 765
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 766
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 766
+    }
+   ],
+   "added": 4,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1322200189",
+   "title": "Crime Junkie",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 537
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 539
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 540
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 540
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 540
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 540
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 540
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 540
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 540
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 540
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 541
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 541
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 541
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 541
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 541
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1494198938",
+   "title": "Daily Self-Improvement Habits",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 66
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 66
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1464919521",
+   "title": "Dateline NBC",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 938
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 943
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 943
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 943
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 943
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 944
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 944
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 946
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 948
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 948
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 947
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 942
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 944
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 944
+    }
+   ],
+   "added": 6,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1518639507",
+   "title": "Doctors of Running Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-18",
+     "episodes": 338
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 338
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-18"
+  },
+  {
+   "id": "1080364582",
+   "title": "Extreme Productivity with Kevin Kruse",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 61
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 61
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1529745183",
+   "title": "FUCK YOU KAREN: Funny Karen Stories from Reddit",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 1
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 1
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1645614328",
+   "title": "Fast Politics with Molly Jong-Fast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 768
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 776
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 776
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 778
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 779
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 780
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 780
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 780
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 782
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 782
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 782
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 783
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 783
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 784
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 785
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 785
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 785
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 787
+    }
+   ],
+   "added": 19,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1453616436",
+   "title": "For The Long Run: Exploring the Why Behind Running",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-06",
+     "episodes": 460
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 461
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 461
+    }
+   ],
+   "added": 1,
+   "since": "2026-12-06"
+  },
+  {
+   "id": "396900791",
+   "title": "Founders Talk: Startups, CEOs, Leadership",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 105
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 105
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1679189639",
+   "title": "Girl, Stand Up | Manifestation + Motivation",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-16",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 70
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 70
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-16"
+  },
+  {
+   "id": "1581898734",
+   "title": "Girls with Goals",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 220
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 220
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1795483480",
+   "title": "Good Hang with Amy Poehler",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 96
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 96
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 96
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 96
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 96
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 96
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 96
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 97
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 97
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 97
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 97
+    }
+   ],
+   "added": 2,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1273606075",
+   "title": "Growth Mindset Psychology: The Science of Self-Improvement",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 573
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 573
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 573
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 574
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 574
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 574
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 575
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 575
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 575
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 575
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 576
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 576
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 576
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 576
+    }
+   ],
+   "added": 3,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1790700890",
+   "title": "Hack Your Workflow: Daily Productivity Tips",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 27
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 27
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 27
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 27
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 27
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 27
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 27
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 27
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 27
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1503955501",
+   "title": "Head Over Feels: Love, Sex, and Relationship Advice",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 67
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 67
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1443178389",
+   "title": "How to Start a Startup",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-12-08",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 44
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-08"
+  },
+  {
+   "id": "1631575530",
+   "title": "I Am Enough: Mastering Self Love Podcast",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 52
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 52
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 52
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 53
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 53
+    }
+   ],
+   "added": 1,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1500927263",
+   "title": "I Survived",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 230
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 231
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 233
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 233
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 233
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 233
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 233
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 232
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 232
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 232
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 234
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 233
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 233
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 233
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 233
+    }
+   ],
+   "added": 3,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1100818156",
+   "title": "I'll Have Another with Lindsey Hein Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-02",
+     "episodes": 400
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-02"
+  },
+  {
+   "id": "1476421791",
+   "title": "I'm Busy Being Awesome - Sustainable Productivity for ADHD",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 386
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 386
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 387
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 387
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 387
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 387
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 387
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 387
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 388
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 389
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 389
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 389
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 389
+    }
+   ],
+   "added": 3,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1458889590",
+   "title": "Idea to Startup",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 281
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1529346075",
+   "title": "Impolitic with John Heilemann",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-26",
+     "episodes": 432
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 436
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 437
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 437
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 438
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 439
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 439
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 439
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 440
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 440
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 440
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 441
+    }
+   ],
+   "added": 9,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "1486961564",
+   "title": "It's About Time | Time Management & Productivity for Work Life & Balance",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 392
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 393
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 393
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 393
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 393
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 393
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 393
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 393
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 393
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 394
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 394
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 394
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 394
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 394
+    }
+   ],
+   "added": 2,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1405163532",
+   "title": "Laugh Factory Stand Up Clips",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 5
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 5
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1496034764",
+   "title": "Let’s Get Vulnerable: Relationship and Dating Advice",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 728
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 728
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 728
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 729
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 730
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 730
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 730
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 730
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 730
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 730
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 731
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 731
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 732
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 732
+    }
+   ],
+   "added": 4,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1518905920",
+   "title": "Life Coaching for Men",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 170
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 170
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "359208879",
+   "title": "Marathon Training Academy",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-20",
+     "episodes": 53
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 53
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 53
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-20"
+  },
+  {
+   "id": "913840678",
+   "title": "Marriage Counselor's Corner: Marriage Advice From a Real Marriage Counselor",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 95
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 95
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1346097120",
+   "title": "Mindful Productivity Podcast",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-14",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 217
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 217
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-14"
+  },
+  {
+   "id": "1379959217",
+   "title": "Morbid",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-29",
+     "episodes": 925
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 928
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 928
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 928
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 929
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 930
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 931
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 931
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 932
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 932
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 932
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 933
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 933
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 933
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 934
+    }
+   ],
+   "added": 9,
+   "since": "2026-11-29"
+  },
+  {
+   "id": "1664629953",
+   "title": "Nobody Asked Us with Des & Kara",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-23",
+     "episodes": 169
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 169
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-23"
+  },
+  {
+   "id": "1192761536",
+   "title": "Pod Save America",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 1570
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 1574
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 1573
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 1573
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 1575
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 1577
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 1577
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 1577
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 1581
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 1581
+    }
+   ],
+   "added": 11,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1774505095",
+   "title": "Raging Moderates with Scott Galloway and Jessica Tarlov",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 271
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 276
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 277
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 278
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 279
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 280
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 280
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 281
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 283
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 283
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 283
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 285
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 285
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 285
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 287
+    }
+   ],
+   "added": 16,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1532461486",
+   "title": "Real Advice In Relationships",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 45
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 45
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1509826894",
+   "title": "RealClearPolitics Podcast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 600
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "840534227",
+   "title": "Relationship Advice",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 631
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 632
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 632
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 632
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 632
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 632
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 632
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 632
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 632
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 633
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 633
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 633
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 634
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 634
+    }
+   ],
+   "added": 3,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1723063713",
+   "title": "Relationship Advice",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-25",
+     "episodes": 634
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 634
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-25"
+  },
+  {
+   "id": "1584700689",
+   "title": "Running After Age 40",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 128
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 128
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "961516002",
+   "title": "Science of Running",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 239
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 239
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 239
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 239
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 239
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 239
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 239
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 239
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1661857970",
+   "title": "Self Care Szn.",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-20",
+     "episodes": 56
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 56
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-20"
+  },
+  {
+   "id": "1717655351",
+   "title": "Self Obsessed",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 142
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 142
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 142
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 143
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 143
+    }
+   ],
+   "added": 1,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1628964677",
+   "title": "Serial Killer: A True Crime Podcast",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 8
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "566985370",
+   "title": "Seth Godin's Startup School",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 15
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 15
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1398191657",
+   "title": "Skill Of Attraction - Men’s Dating & Relationship Advice",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 3
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1521532868",
+   "title": "Some Work, All Play",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 345
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 345
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 345
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 345
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1089216339",
+   "title": "Someone Knows Something",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 110
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 110
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1556032684",
+   "title": "Stand up Comedy",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 7
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 7
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1355180130",
+   "title": "Start Here",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-12-26",
+     "episodes": 50
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-26"
+  },
+  {
+   "id": "992277217",
+   "title": "Startup School Radio",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 3
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 3
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "348690336",
+   "title": "Startup Stories - Mixergy",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 36
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 35
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 34
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 33
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 33
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 33
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 33
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 33
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 33
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 33
+    }
+   ],
+   "added": -2,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "366931951",
+   "title": "Startups For the Rest of Us",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 329
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 329
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 329
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 329
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 329
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1636889625",
+   "title": "THE RUNNING EFFECT PODCAST",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 801
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 808
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 808
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 809
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 810
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 810
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 810
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 813
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 812
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 812
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 814
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 814
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 814
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 815
+    }
+   ],
+   "added": 14,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1145974783",
+   "title": "TechCrunch Startup News",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-26",
+     "episodes": 2007
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "668541939",
+   "title": "The 5 AM Miracle: Healthy Productivity for High Achievers",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 708
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 708
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1755941059",
+   "title": "The Average Runner",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 47
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 47
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1203808663",
+   "title": "The Bad Girls Bible - Sex, Relationships, Dating, Love & Marriage Advice",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 63
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 63
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1709094640",
+   "title": "The Better You - Personal growth and Self-improvement with an open mind approach",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 6
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 6
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 6
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1709915679",
+   "title": "The Bootstrap - Building Startups from Scratch",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 75
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1447684472",
+   "title": "The Bulwark Daily",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 506
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 506
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1515786216",
+   "title": "The Cal Newport Show",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 476
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 477
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 477
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 477
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 477
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 477
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 477
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 477
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 477
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 479
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 479
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 479
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 479
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 479
+    }
+   ],
+   "added": 3,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "641742791",
+   "title": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-16",
+     "episodes": 917
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 917
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 917
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 917
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 917
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 917
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 917
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 918
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 918
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 919
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 919
+    }
+   ],
+   "added": 2,
+   "since": "2026-12-16"
+  },
+  {
+   "id": "1712162907",
+   "title": "The Dry Bar Comedy Podcast",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 44
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 44
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1548604447",
+   "title": "The Ezra Klein Show",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 550
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 553
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 553
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 554
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 554
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 554
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 554
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 554
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 554
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 554
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 555
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 555
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 555
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 555
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 555
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 555
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 556
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 556
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 556
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 556
+    }
+   ],
+   "added": 6,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1766128405",
+   "title": "The Faster Beyond 50 Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-27",
+     "episodes": 74
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 75
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 76
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 76
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 76
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 76
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 77
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 77
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 77
+    }
+   ],
+   "added": 3,
+   "since": "2026-11-27"
+  },
+  {
+   "id": "1563282167",
+   "title": "The Growth Guide: Self-Improvement | Greatness | Impact | Creators | FI |",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 176
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 176
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1634014675",
+   "title": "The Habit Thrive Podcast ~ Self Care Habits, Mindfulness & Wellness Routines for Women 50 & Beyond",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-17",
+     "episodes": 235
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 235
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 236
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 236
+    }
+   ],
+   "added": 1,
+   "since": "2026-12-17"
+  },
+  {
+   "id": "360084272",
+   "title": "The Joe Rogan Experience",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 2000
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 2000
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1551582052",
+   "title": "The Lincoln Project",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 600
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 600
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1510240831",
+   "title": "The MeidasTouch Podcast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 2204
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 2208
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 2208
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 2208
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 2209
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 2209
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 2209
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 2209
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 2210
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 2210
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 2210
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 2210
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 2210
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 2211
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 2211
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 2211
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 2211
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 2211
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 2211
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 2212
+    }
+   ],
+   "added": 8,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1609342417",
+   "title": "The Midlife Makeover Show | Women Over 40: Menopause, Divorce, Empty Nest, Self-Care & Reinvention",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 364
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 364
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 364
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 365
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 365
+    }
+   ],
+   "added": 1,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1057255460",
+   "title": "The NPR Politics Podcast",
+   "term": "politics",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 2010
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 2011
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 2011
+    }
+   ],
+   "added": 1,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1557275233",
+   "title": "The Nikki Glaser Podcast",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-20",
+     "episodes": 535
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 535
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 535
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 535
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-20"
+  },
+  {
+   "id": "1687840766",
+   "title": "The Organized Coach - Productivity, Systems, Time Management, ADHD, Life Coach, Declutter Your Home, Life, and Business",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 210
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 210
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 210
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 211
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 211
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 211
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 211
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 211
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 211
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 211
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 212
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 212
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 212
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 212
+    }
+   ],
+   "added": 2,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "955075042",
+   "title": "The Productivity Show",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-14",
+     "episodes": 24
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 24
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 24
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 24
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 24
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 24
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 24
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 24
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 24
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-14"
+  },
+  {
+   "id": "1741984871",
+   "title": "The Runna Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 136
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 136
+    }
+   ],
+   "added": 0,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1554535778",
+   "title": "The Running Explained Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 240
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 242
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 242
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 243
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 243
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 243
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 243
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 243
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 243
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 243
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 244
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 244
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 244
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 244
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 244
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 244
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 244
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 244
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 244
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 244
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1593424985",
+   "title": "The Startup Ideas Podcast",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 399
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 403
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 403
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 404
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 404
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 404
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 405
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 407
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 407
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 407
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 408
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 408
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 408
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 409
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 409
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 410
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 410
+    }
+   ],
+   "added": 11,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1170932252",
+   "title": "The Strength Running Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 486
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 489
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 489
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 489
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 489
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 488
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 490
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 490
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 490
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 490
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 490
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 489
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 489
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 489
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 491
+    }
+   ],
+   "added": 5,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "958230465",
+   "title": "The Twenty Minute VC (20VC): Venture Capital | Startup Funding | The Pitch",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 1546
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 1546
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 1549
+    }
+   ],
+   "added": 3,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1583132133",
+   "title": "The Weekly Show with Jon Stewart",
+   "term": "comedy",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 103
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 103
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1766286443",
+   "title": "The Women's Running Lab",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-12-11",
+     "episodes": 58
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 58
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 58
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 58
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 58
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 58
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-11"
+  },
+  {
+   "id": "1514567166",
+   "title": "The Women's Running Podcast",
+   "term": "running",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 402
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 411
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 412
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 414
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 415
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 415
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 417
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 419
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 420
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 420
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 422
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 424
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 424
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 426
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 426
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 427
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 429
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 429
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 430
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 432
+    }
+   ],
+   "added": 30,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "315114957",
+   "title": "This Week in Startups",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 1507
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 1514
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 1514
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 1514
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 1516
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 1516
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 1517
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 1517
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 1517
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 1498
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 1499
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 1499
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 1500
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 1501
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 1501
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 1501
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 1502
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 1502
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 1503
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 1503
+    }
+   ],
+   "added": -4,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1236471113",
+   "title": "Time Management / Productivity From Daily Steps Toward Success: Motivation / Success / Inspiration",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 875
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 875
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 875
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 875
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 875
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 875
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1062418176",
+   "title": "True Crime Garage",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-12-04",
+     "episodes": 1157
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 1160
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 1160
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 1160
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 1160
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 1160
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 1160
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 1160
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 1162
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 1162
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 1162
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 1162
+    }
+   ],
+   "added": 5,
+   "since": "2026-12-04"
+  },
+  {
+   "id": "1232009882",
+   "title": "True Crime Obsessed",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 654
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 658
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 659
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 659
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 660
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 660
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 660
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 660
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 660
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 660
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 662
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 662
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 661
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 661
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 661
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 661
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 662
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 662
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 662
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 662
+    }
+   ],
+   "added": 8,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1618050230",
+   "title": "True Crime with Kendall Rae",
+   "term": "true crime",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 311
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 313
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 313
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 314
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 314
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 314
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 314
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 314
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 314
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 314
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 315
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 315
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 315
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 315
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 315
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 315
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 315
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 315
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 315
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 315
+    }
+   ],
+   "added": 4,
+   "since": "2026-11-25"
+  },
+  {
+   "id": "1699059668",
+   "title": "Unbothered: Mastering Self-Improvement",
+   "term": "self improvement",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 8
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 8
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1495592804",
+   "title": "Welcome to Relationship Advice's #1 relationship podcast, \"Why does love hurt so good?\"",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-16",
+     "episodes": 56
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 56
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 56
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-16"
+  },
+  {
+   "id": "988410790",
+   "title": "What Healthy Couples Know That You Don't: Relationship Advice & Communication Skills",
+   "term": "relationship advice",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 182
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 182
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 182
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 182
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 183
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 183
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 183
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 183
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 183
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 183
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 183
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 183
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 183
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 183
+    }
+   ],
+   "added": 1,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1776337638",
+   "title": "Work Less, Do More: Proven Productivity Hacks to Save Time and Maximize Results",
+   "term": "productivity",
+   "points": [
+    {
+     "date": "2026-12-13",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 50
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 50
+    }
+   ],
+   "added": 0,
+   "since": "2026-12-13"
+  },
+  {
+   "id": "1236907421",
+   "title": "Y Combinator Startup Podcast",
+   "term": "startup",
+   "points": [
+    {
+     "date": "2026-11-25",
+     "episodes": 351
+    },
+    {
+     "date": "2026-12-08",
+     "episodes": 353
+    },
+    {
+     "date": "2026-12-09",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-10",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-11",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-12",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-13",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-14",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-15",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-16",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-17",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-18",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-19",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-20",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-21",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-22",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-23",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-24",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-25",
+     "episodes": 354
+    },
+    {
+     "date": "2026-12-26",
+     "episodes": 354
+    }
+   ],
+   "added": 3,
+   "since": "2026-11-25"
+  }
+ ],
+ "ranks": [
+  {
+   "term": "comedy",
+   "date": "2026-12-26",
+   "base": "2026-12-19",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "Stand up Comedy",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "Laugh Factory Stand Up Clips",
+     "before": 2
+    },
+    {
+     "pos": 3,
+     "title": "FUCK YOU KAREN: Funny Karen Stories from Reddit",
+     "before": 3
+    },
+    {
+     "pos": 4,
+     "title": "Comedy Central Stand-Up",
+     "before": 5
+    },
+    {
+     "pos": 5,
+     "title": "Good Hang with Amy Poehler",
+     "before": 4
+    },
+    {
+     "pos": 6,
+     "title": "The Weekly Show with Jon Stewart",
+     "before": 7
+    },
+    {
+     "pos": 7,
+     "title": "The Dry Bar Comedy Podcast",
+     "before": 6
+    },
+    {
+     "pos": 8,
+     "title": "Conan O’Brien Needs A Friend",
+     "before": 8
+    },
+    {
+     "pos": 9,
+     "title": "The Joe Rogan Experience",
+     "before": 9
+    },
+    {
+     "pos": 10,
+     "title": "The Nikki Glaser Podcast",
+     "before": null
+    }
+   ]
+  },
+  {
+   "term": "politics",
+   "date": "2026-12-26",
+   "base": "2026-12-19",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "The Bulwark Daily",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "Pod Save America",
+     "before": 2
+    },
+    {
+     "pos": 3,
+     "title": "The Lincoln Project",
+     "before": 5
+    },
+    {
+     "pos": 4,
+     "title": "Bulwark Takes",
+     "before": 4
+    },
+    {
+     "pos": 5,
+     "title": "Raging Moderates with Scott Galloway and Jessica Tarlov",
+     "before": 3
+    },
+    {
+     "pos": 6,
+     "title": "The NPR Politics Podcast",
+     "before": 6
+    },
+    {
+     "pos": 7,
+     "title": "Fast Politics with Molly Jong-Fast",
+     "before": 7
+    },
+    {
+     "pos": 8,
+     "title": "The MeidasTouch Podcast",
+     "before": 9
+    },
+    {
+     "pos": 9,
+     "title": "The Ezra Klein Show",
+     "before": 8
+    },
+    {
+     "pos": 10,
+     "title": "Impolitic with John Heilemann",
+     "before": 10
+    }
+   ]
+  },
+  {
+   "term": "productivity",
+   "date": "2026-12-26",
+   "base": "2026-12-19",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "Work Less, Do More: Proven Productivity Hacks to Save Time and Maximize Results",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "The Organized Coach - Productivity, Systems, Time Management, ADHD, Life Coach, Declutter Your Home, Life, and Business",
+     "before": 5
+    },
+    {
+     "pos": 3,
+     "title": "The Cal Newport Show",
+     "before": 3
+    },
+    {
+     "pos": 3,
+     "title": "Beyond the To-Do List - Productivity for Work and Life",
+     "before": 2
+    },
+    {
+     "pos": 4,
+     "title": "Extreme Productivity with Kevin Kruse",
+     "before": 4
+    },
+    {
+     "pos": 5,
+     "title": "The 5 AM Miracle: Healthy Productivity for High Achievers",
+     "before": 9
+    },
+    {
+     "pos": 6,
+     "title": "It's About Time | Time Management & Productivity for Work Life & Balance",
+     "before": 10
+    },
+    {
+     "pos": 7,
+     "title": "Mindful Productivity Podcast",
+     "before": 6
+    },
+    {
+     "pos": 8,
+     "title": "I'm Busy Being Awesome - Sustainable Productivity for ADHD",
+     "before": 7
+    },
+    {
+     "pos": 9,
+     "title": "The Productivity Show",
+     "before": null
+    }
+   ]
+  },
+  {
+   "term": "relationship advice",
+   "date": "2026-12-26",
+   "base": "2026-12-19",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "Relationship Advice",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "Let’s Get Vulnerable: Relationship and Dating Advice",
+     "before": 4
+    },
+    {
+     "pos": 3,
+     "title": "Head Over Feels: Love, Sex, and Relationship Advice",
+     "before": 3
+    },
+    {
+     "pos": 4,
+     "title": "Marriage Counselor's Corner: Marriage Advice From a Real Marriage Counselor",
+     "before": 2
+    },
+    {
+     "pos": 5,
+     "title": "What Healthy Couples Know That You Don't: Relationship Advice & Communication",
+     "before": 6
+    },
+    {
+     "pos": 6,
+     "title": "Real Advice In Relationships",
+     "before": 5
+    },
+    {
+     "pos": 7,
+     "title": "Relationship Advice",
+     "before": null
+    },
+    {
+     "pos": 8,
+     "title": "The Bad Girls Bible - Sex, Relationships, Dating, Love & Marriage Advice",
+     "before": 7
+    },
+    {
+     "pos": 9,
+     "title": "Ask Dr. Jodi - Mental Health & Relationship Advice",
+     "before": 8
+    },
+    {
+     "pos": 10,
+     "title": "Skill Of Attraction - Men’s Dating & Relationship Advice",
+     "before": 9
+    }
+   ]
+  },
+  {
+   "term": "running",
+   "date": "2026-12-26",
+   "base": "2026-12-19",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "The Runna Podcast",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "Running After Age 40",
+     "before": 3
+    },
+    {
+     "pos": 3,
+     "title": "The Running Explained Podcast",
+     "before": 4
+    },
+    {
+     "pos": 4,
+     "title": "Coach Bennett's Podcast",
+     "before": 2
+    },
+    {
+     "pos": 5,
+     "title": "The Average Runner",
+     "before": 5
+    },
+    {
+     "pos": 6,
+     "title": "The Strength Running Podcast",
+     "before": 7
+    },
+    {
+     "pos": 7,
+     "title": "Ali on the Run Show",
+     "before": 8
+    },
+    {
+     "pos": 8,
+     "title": "The Women's Running Podcast",
+     "before": 6
+    },
+    {
+     "pos": 9,
+     "title": "Science of Running",
+     "before": null
+    },
+    {
+     "pos": 10,
+     "title": "Marathon Training Academy",
+     "before": null
+    }
+   ]
+  },
+  {
+   "term": "self improvement",
+   "date": "2026-12-26",
+   "base": "2026-12-19",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "Growth Mindset Psychology: The Science of Self-Improvement",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "Unbothered: Mastering Self-Improvement",
+     "before": 6
+    },
+    {
+     "pos": 3,
+     "title": "Girls with Goals",
+     "before": 2
+    },
+    {
+     "pos": 4,
+     "title": "Life Coaching for Men",
+     "before": 3
+    },
+    {
+     "pos": 5,
+     "title": "I Am Enough: Mastering Self Love Podcast",
+     "before": null
+    },
+    {
+     "pos": 6,
+     "title": "Girl, Stand Up | Manifestation + Motivation",
+     "before": 8
+    },
+    {
+     "pos": 7,
+     "title": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
+     "before": 5
+    },
+    {
+     "pos": 8,
+     "title": "Daily Self-Improvement Habits",
+     "before": 9
+    },
+    {
+     "pos": 9,
+     "title": "The Midlife Makeover Show | Women Over 40: Menopause, Divorce, Empty Nest, Self-Care & Reinvention",
+     "before": 4
+    },
+    {
+     "pos": 10,
+     "title": "The Growth Guide: Self-Improvement | Greatness | Impact | Creators | FI |",
+     "before": 7
+    }
+   ]
+  },
+  {
+   "term": "startup",
+   "date": "2026-12-26",
+   "base": "2026-12-19",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "Y Combinator Startup Podcast",
+     "before": 2
+    },
+    {
+     "pos": 2,
+     "title": "StartUp Podcast",
+     "before": 1
+    },
+    {
+     "pos": 3,
+     "title": "The Startup Ideas Podcast",
+     "before": 4
+    },
+    {
+     "pos": 4,
+     "title": "Startups from Scratch with Scotty Allen",
+     "before": 3
+    },
+    {
+     "pos": 5,
+     "title": "Idea to Startup",
+     "before": 5
+    },
+    {
+     "pos": 6,
+     "title": "Founders Talk: Startups, CEOs, Leadership",
+     "before": 6
+    },
+    {
+     "pos": 7,
+     "title": "Seth Godin's Startup School",
+     "before": 7
+    },
+    {
+     "pos": 8,
+     "title": "This Week in Startups",
+     "before": 8
+    },
+    {
+     "pos": 9,
+     "title": "Startup Stories - Mixergy",
+     "before": 9
+    },
+    {
+     "pos": 10,
+     "title": "How to Start a Startup",
+     "before": 10
+    }
+   ]
+  },
+  {
+   "term": "true crime",
+   "date": "2026-12-26",
+   "base": "2026-12-19",
+   "rows": [
+    {
+     "pos": 1,
+     "title": "Crime Junkie",
+     "before": 1
+    },
+    {
+     "pos": 2,
+     "title": "Serial Killer: A True Crime Podcast",
+     "before": 3
+    },
+    {
+     "pos": 3,
+     "title": "True Crime with Kendall Rae",
+     "before": 2
+    },
+    {
+     "pos": 4,
+     "title": "Dateline NBC",
+     "before": 4
+    },
+    {
+     "pos": 5,
+     "title": "Someone Knows Something",
+     "before": 5
+    },
+    {
+     "pos": 6,
+     "title": "20/20",
+     "before": 6
+    },
+    {
+     "pos": 7,
+     "title": "True Crime Obsessed",
+     "before": 7
+    },
+    {
+     "pos": 8,
+     "title": "I Survived",
+     "before": 8
+    },
+    {
+     "pos": 9,
+     "title": "True Crime Garage",
+     "before": 10
+    },
+    {
+     "pos": 10,
+     "title": "Casefile True Crime",
+     "before": null
+    }
+   ]
+  }
+ ]
+}
