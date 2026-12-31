@@ -1,0 +1,16 @@
+[Unit]
+Description=Podcast site: pull visitor logs from Cloudflare D1 into PostgreSQL
+Wants=network-online.target
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+User=jinnu
+Group=jinnu
+Environment=PYTHONUNBUFFERED=1
+# 바깥 감시 주소. 아직 없으면 신호 없이 돈다 (앞의 - 는 파일이 없어도 된다는 뜻)
+EnvironmentFile=-/etc/podcast-site-hc.env
+ExecStartPre=/usr/local/sbin/podcast-hc-ping start
+ExecStart=/home/jinnu/podcast/py/venv/bin/python /home/jinnu/podcast/py/pull_site.py
+ExecStopPost=/usr/local/sbin/podcast-hc-ping end
+TimeoutStartSec=10min

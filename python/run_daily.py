@@ -49,9 +49,9 @@ def fetch(term, out_dir):
     return None, f"받기 실패: {term} ({last_error}, {1 + RETRIES}번 시도)"
 
 
-def send_alert(webhook, problems):
+def send_alert(webhook, problems, name="podcast-daily-py"):
     now = datetime.now(ZoneInfo("Asia/Seoul")).strftime("%m-%d %H:%M")
-    lines = [f"[podcast-daily-py] 문제 {len(problems)}건 ({socket.gethostname()}, {now} KST)"]
+    lines = [f"[{name}] 문제 {len(problems)}건 ({socket.gethostname()}, {now} KST)"]
     lines += [f"- {p}" for p in problems]
     message = "\n".join(lines)
     print(message)
@@ -62,7 +62,7 @@ def send_alert(webhook, problems):
         webhook,
         data=json.dumps({"content": message}).encode(),
         # 디스코드는 파이썬 기본 User-Agent 를 막는다. 이름을 따로 붙인다
-        headers={"Content-Type": "application/json", "User-Agent": "podcast-daily-py/1.0"},
+        headers={"Content-Type": "application/json", "User-Agent": f"{name}/1.0"},
         method="POST",
     )
     try:
