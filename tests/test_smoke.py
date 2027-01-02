@@ -21,8 +21,8 @@ def test_good_code_passes_and_leaves_nothing(home, counts):
     before = counts()
     done = run(live(home))
     assert done.returncode == 0, done.stdout + done.stderr
-    assert "검색어 8개 통과" in done.stdout
-    assert counts() == before and before["public.shows"] == 80
+    assert f"검색어 {len(TERMS)}개 통과" in done.stdout
+    assert counts() == before and before["public.shows"] == 10 * len(TERMS)
 
 
 def test_nine_results_is_only_a_note(home):
@@ -32,9 +32,9 @@ def test_nine_results_is_only_a_note(home):
 
 def test_new_term_without_raw_is_reported_not_failed(home):
     path = live(home) / "load_raw.py"
-    path.write_text(path.read_text().replace('"comedy"]', '"comedy", "science"]'))
+    path.write_text(path.read_text().replace('"technology",\n]', '"technology", "new term",\n]'))
     done = run(live(home))
-    assert done.returncode == 0 and "원본이 아직 없는 검색어: science" in done.stdout
+    assert done.returncode == 0 and "원본이 아직 없는 검색어: new term" in done.stdout
 
 
 @pytest.mark.parametrize("name, old, new, expect", [
@@ -66,4 +66,4 @@ def test_script_only_on_server_still_works(home):
 
 
 def test_terms_match_fixture():
-    assert all(t in (ROOT / "python" / "load_raw.py").read_text() for t in TERMS)
+    assert all(f'"{t}"' in (ROOT / "python" / "load_raw.py").read_text() for t in TERMS)

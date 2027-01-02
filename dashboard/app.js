@@ -22,18 +22,16 @@ function drawKpis(s) {
 }
 
 function drawRuns(runs) {
-  const terms = [...new Set(runs.flatMap((r) => Object.keys(r.terms)))].sort();
-  const head = `<tr><th>시각 (KST)</th><th>수집기</th>${terms.map((t) => `<th>${esc(t)}<br><span class="sub">찾음 / 새로</span></th>`).join("")}<th>결과</th></tr>`;
+  // 검색어가 20개라 칸으로 늘어놓지 않는다. 실행마다 합계를 적고, 10개를 못 채운 검색어만 이름을 적는다
+  const head = `<tr><th>시각 (KST)</th><th>수집기</th><th class="num">검색어</th><th class="num">찾은 채널</th><th class="num">새 채널</th><th>10개보다 적게 온 검색어</th><th>결과</th></tr>`;
   const body = runs.map((r) => {
-    const cells = terms.map((t) => {
-      const x = r.terms[t];
-      if (!x) return `<td class="sub">-</td>`;
-      const cls = x.status === "ok" ? "" : "bad";
-      return `<td class="${cls}">${x.found} / ${x.inserted}${x.status === "ok" ? "" : ` (${esc(x.status)})`}</td>`;
-    }).join("");
+    const terms = Object.entries(r.terms);
+    const sum = (key) => terms.reduce((n, [, x]) => n + x[key], 0);
+    const few = terms.filter(([, x]) => x.status !== "ok" || x.found < 10)
+      .map(([t, x]) => `<span class="${x.status === "ok" ? "" : "bad"}">${esc(t)} ${x.found}개${x.status === "ok" ? "" : ` (${esc(x.status)})`}</span>`).join(", ");
     const source = (r.source === "python" ? "Python" : "bash") + (r.timer ? "" : " (손으로)");
     const result = r.ok ? `<td class="ok">합격</td>` : r.complete === false ? `<td class="sub">일부만</td>` : `<td class="bad">문제</td>`;
-    return `<tr><td>${esc(r.at)}</td><td>${source}</td>${cells}${result}</tr>`;
+    return `<tr><td>${esc(r.at)}</td><td>${source}</td><td class="num">${terms.length}개</td><td class="num">${sum("found")}</td><td class="num">${sum("inserted")}</td><td class="few">${few || `<span class="sub">없음</span>`}</td>${result}</tr>`;
   }).join("");
   $("runs").innerHTML = head + body;
 }

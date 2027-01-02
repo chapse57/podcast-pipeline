@@ -7,7 +7,7 @@
 """
 import json
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -19,8 +19,12 @@ TOP_GROWTH = 10      # 에피소드가 가장 많이 늘어난 채널 몇 개를
 RECENT_RUNS = 14     # 최근 실행 몇 번을 보여 줄지 (하루 2번 x 7일)
 RANK_DAYS = 7        # 순위 변화를 며칠 전과 비교할지
 TIMER_TIMES = ("08:30", "20:30")  # systemd 타이머가 도는 시각 (KST)
+TIMER_MINUTES = 5    # 타이머 시각부터 이 분 안에 기록되면 타이머 실행. 받는 데 1분쯤 걸려 기록은 08:31에 남는다
+BATCH_GAP = timedelta(seconds=60)  # 앞 검색어와 이보다 벌어지면 다른 실행으로 본다
 from load_raw import TERMS as NOW_TERMS
-TERM_SETS = ({"running", "politics", "true crime", "startup"}, set(NOW_TERMS))  # 12/13 전 실행은 4개, 그 뒤는 load_raw.py 목록
+FIRST_TERMS = {"running", "politics", "true crime", "startup"}                                            # 2026-12-13 전
+SECOND_TERMS = FIRST_TERMS | {"relationship advice", "self improvement", "productivity", "comedy"}       # 2027-01-02 전
+TERM_SETS = (FIRST_TERMS, SECOND_TERMS, set(NOW_TERMS))  # 검색어를 바꿀 때 지금까지 쓰던 묶음을 여기 남긴다. 빼면 지난 실행이 "일부만"이 된다
 
 
 def read_env(path):
@@ -52,23 +56,34 @@ def kst(ts):
     return ts.astimezone(KST).strftime("%Y-%m-%d %H:%M") if ts else None
 
 
+def by_timer(at):
+    """"2027-01-02 08:31" 이 타이머 시각부터 TIMER_MINUTES 분 안인가."""
+    minute = int(at[-5:-3]) * 60 + int(at[-2:])
+    return any(0 <= minute - (int(t[:2]) * 60 + int(t[3:])) < TIMER_MINUTES for t in TIMER_TIMES)
+
+
 def build(cur):
-    # 1. 실행 기록: 서버가 직접 돈 것(server: bash, python)만. 같은 분에 돈 검색어 묶음을 실행 1번으로 본다
+    # 1. 실행 기록: 서버가 직접 돈 것(server: bash, python)만. 이어서 들어간 검색어 묶음을 실행 1번으로 본다.
+    #    "같은 분"으로 묶으면 20:31:59 에 시작한 실행이 둘로 갈라진다
     cur.execute("""
-        select date_trunc('minute', ranat) as batch, source, term, found, inserted, status
+        select ranat, source, term, found, inserted, status
           from runs
          where source in ('server', 'python')
-         order by batch desc, term
+         order by ranat, term
     """)
-    batches = {}
-    for batch, source, term, found, inserted, status in cur.fetchall():
-        b = batches.setdefault(batch, {"at": kst(batch), "source": source, "terms": {}})
+    batches, last = [], None
+    for ranat, source, term, found, inserted, status in cur.fetchall():
+        b = batches[-1] if batches else None
+        if b is None or b["source"] != source or term in b["terms"] or ranat - last > BATCH_GAP:
+            b = {"at": kst(ranat), "source": source, "terms": {}}
+            batches.append(b)
         b["terms"][term] = {"found": found, "inserted": inserted, "status": status}
-    ordered = sorted(batches.values(), key=lambda b: b["at"], reverse=True)
+        last = ranat
+    ordered = batches[::-1]
     for b in ordered:
         b["complete"] = set(b["terms"]) in TERM_SETS  # 손으로 검색어 일부만 돌린 시험은 False
         b["ok"] = b["complete"] and all(t["status"] == "ok" for t in b["terms"].values())
-        b["timer"] = b["at"][-5:] in TIMER_TIMES  # 08:30·20:30 이 아니면 사람이 손으로 돌린 실행
+        b["timer"] = by_timer(b["at"])  # 08:30·20:30 무렵이 아니면 사람이 손으로 돌린 실행
     # 연속 합격은 타이머가 혼자 돈 실행만 센다. 손으로 돌린 실행까지 세면 숫자가 부풀려진다
     streak = 0
     for b in ordered:

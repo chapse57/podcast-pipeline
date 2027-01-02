@@ -14,7 +14,9 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 TERMS = ["running", "politics", "true crime", "startup", "relationship advice",
-         "self improvement", "productivity", "comedy"]
+         "self improvement", "productivity", "comedy",
+         "food", "film", "video games", "science", "history", "travel",
+         "parenting", "personal finance", "mma", "health", "psychology", "technology"]
 
 
 def fake_results(term, n=10):

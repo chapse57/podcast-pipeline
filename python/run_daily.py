@@ -25,6 +25,8 @@ RAW = Path.home() / "podcast" / "py" / "raw"
 SEARCH_URL = "https://itunes.apple.com/search?"
 RETRIES = 2            # bash 의 curl --retry 2 와 같다: 처음 1번 + 다시 2번
 RETRY_WAIT = 5         # 다시 받기 전에 쉬는 초
+TERM_GAP = 3           # 검색 사이에 쉬는 초. 애플 안내의 한도가 1분에 20번쯤이라 검색어 20개를 한꺼번에 보내지 않는다
+FETCH_LIMIT = 10 * 60  # 받기에 쓰는 시간 한도(초). 애플이 멈춰 있어도 systemd 가 끊는 20분 전에 끝내고 알림을 보낸다
 
 
 def fetch(term, out_dir):
@@ -89,7 +91,13 @@ def main():
 
     # 1. 받기: DB 상태와 상관없이 먼저 받아서 원본을 남긴다
     fetched = []
-    for term in TERMS:
+    started = time.monotonic()
+    for i, term in enumerate(TERMS):
+        if time.monotonic() - started > FETCH_LIMIT:
+            problems.append(f"받기 실패: {term} (받는 시간이 {FETCH_LIMIT // 60}분을 넘어 건너뜀)")
+            continue
+        if i:
+            time.sleep(TERM_GAP)
         path, problem = fetch(term, out_dir)
         if problem:
             problems.append(problem)

@@ -11,7 +11,7 @@
   header { padding:24px 24px 8px; max-width:1100px; margin:0 auto; }
   h1 { font-size:22px; margin:0 0 4px; }
   .sub { color:var(--sub); font-size:13px; }
-  main { max-width:1100px; margin:0 auto; padding:8px 24px 40px; display:grid; gap:16px; }
+  main { max-width:1100px; margin:0 auto; padding:8px 24px 40px; display:grid; grid-template-columns:minmax(0,1fr); gap:16px; }
   .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px,1fr)); gap:12px; }
   .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; }
   .kpi .label { color:var(--sub); font-size:12px; }
@@ -28,6 +28,7 @@
   .growth tr { cursor:pointer; }
   .growth tr.sel { background:#eef4ff; }
   .growth td.title { white-space:normal; }
+  td.few { white-space:normal; min-width:160px; }
   .ranks { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:16px; }
   .ranks > div { min-width:0; }
   .ranks table { table-layout:fixed; }
@@ -76,6 +77,6 @@
   코드: <a href="https://github.com/chapse57/podcast-pipeline">github.com/chapse57/podcast-pipeline</a>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=0102"></script>
 </body>
 </html>
